@@ -1,0 +1,148 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "Edu NSW ACT Cursive", cursive;
+}
+
+body {
+    font-size: 24px;
+    background-image: url('./images/fundo-postit-roxo.png');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    margin: 0;
+    padding: 40px 20px;
+    display: flex;
+    justify-content: center;
+}
+
+header {
+    display: flex;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.container {
+    background-color: #a95bfc;
+    width: 100%;
+    max-width: 800px;
+    padding: 30px 40px;
+
+    border: 3px solid #1e1e1e;
+    border-radius: 4px 15px 3px 25px / 15px 5px 25px 4px;
+
+    box-shadow: 8px 12px 0px rgba(0, 0, 0, 0.15);
+    
+    position: relative;
+    transform: rotate(-0.5deg);
+}
+
+section{
+    padding: 16px 0;
+    }
+
+section h1 {
+    text-align: center;
+    font-size: 30px;
+    color: #7b1d80;
+    padding: 16px;
+}
+
+form{
+    display: flex;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+h2{
+    font-size: 24px;
+    text-align: center;  
+    padding: 8px;
+}
+
+form input{
+    display: block;
+    width: 350px;
+    max-width: 100%;
+    padding: 8px;
+    margin: 0 auto 8px auto;
+    background-color: rgba(133, 89, 158, 0.5);
+    font-size: 24px;
+    color: #ecf0f1;
+}
+
+form input::placeholder {
+    color: #c0bfbf;
+}
+
+form button{
+    background-color: #b42edd;
+    color: #ecf0f1;
+    border: none;
+    cursor: pointer;
+    width: 150px;
+    margin: 4px auto 8px auto;
+    padding: 8px;
+    display: block;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+input:focus{
+    outline-color: #832099;
+}
+
+.container{
+    margin: 0 auto;
+}
+
+li {
+    background-color: rgba(255, 255, 255, 0.25); /* Fundo sutil para separar */
+    margin-bottom: 12px;
+    padding: 8px;
+    border-bottom: 2px dashed #1e1e1e; /* Linha pontilhada de caderno */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: all 0.3s ease;
+}
+
+button img {
+    width: 18px;
+    height: 18px;
+    object-fit: contain;
+    display: block;
+}
+
+.tarefa {
+    cursor: pointer;
+}
+
+#lista-de-tarefas li.completed .tarefa{
+    text-decoration: line-through;
+    text-decoration-thickness: 3px; /* Risco mais forte */
+    color: rgba(30, 30, 30, 0.4);
+    background-color: rgba(0, 0, 0, 0.03);
+    border-bottom-color: rgba(0, 0, 0, 0.1);
+}
+
+.actions { display: flex; gap: 6px; }
+.btn {
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    padding: 6px;
+    border-radius: 4px;
+}
+.btn:hover { background: rgba(0,0,0,0.04); }
+
+footer {
+    text-align: center;
+    margin-top: 180px;
+}
+
+footer p{
+    font-size: 10px;
+    color: #464646;
+}
