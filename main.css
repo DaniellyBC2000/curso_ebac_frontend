@@ -1,0 +1,83 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Montserrat", sans-serif;
+    background-color: #f4f1f8;
+    color: #333;
+    min-height: 100vh;
+}
+
+header {
+    background-color: #7C4C73;
+    color: #fff;
+    padding: 20px 16px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 24px;
+    font-weight: 700;
+}
+
+#cadastro {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 16px;
+}
+
+.container {
+    width: 100%;
+    max-width: 460px;
+    background-color: #fff;
+    padding: 28px;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(41, 32, 57, 0.08);
+}
+
+.container h2 {
+    font-size: 20px;
+    color: #7C4C73;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.form-campo {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 16px;
+}
+
+.form-campo input {
+    font-family: "Montserrat", sans-serif;
+    font-size: 14px;
+    padding: 10px 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.form-campo input:focus {
+    border-color: #7C4C73;
+}
+
+form button[type="submit"] {
+    background-color: #7C4C73;
+    color: #fff;
+    font-family: "Montserrat", sans-serif;
+    align-self: center;
+}
+
+.form-check-label {
+  font-size: 0.9rem;
+  color:  #212529;
+}
+
+form button[type="submit"]:hover {
+    background-color: #5e3757;
+}
