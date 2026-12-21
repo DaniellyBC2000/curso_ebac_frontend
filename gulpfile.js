@@ -5,7 +5,7 @@ const uglify = require('gulp-uglify');
 const imageMin = require('gulp-imagemin');
 
 function comprimirImagem() {
-    return gulp.src('./source/images/*')
+    return gulp.src('./source/images/*', { encoding: false })
         .pipe(imageMin())
         .pipe(gulp.dest('./build/images'));
 }

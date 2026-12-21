@@ -1,5 +1,6 @@
 @use './config/reset';
 @use './config/variaveis';
+@use 'sass:color';
 
 
 body {
@@ -49,7 +50,7 @@ button {
     cursor: pointer;
 
     &:hover {
-        background-color: darken(variaveis.$primary-color, 15%);
+        background-color: color.adjust(variaveis.$primary-color, $lightness: -15%);
     }
 }
 

@@ -58,7 +58,7 @@ button {
   cursor: pointer;
 }
 button:hover {
-  background-color: darken(#44bd32, 15%);
+  background-color: rgb(18.1311018131%, 50.3937976864%, 13.3316925096%);
 }
 
 @media screen and (max-width: 767px) {
