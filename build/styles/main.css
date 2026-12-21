@@ -1,0 +1,69 @@
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+a {
+  text-decoration: none;
+}
+
+li {
+  list-style: none;
+}
+
+body {
+  background-color: #f5f6fa;
+  font-family: Arial, sans-serif;
+  color: #333;
+  margin: 0;
+}
+
+.container {
+  max-width: 1024px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+h1 {
+  color: #44bd32;
+}
+
+p {
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin: 32px 0;
+}
+.gallery img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+button {
+  background-color: #44bd32;
+  color: #f5f6fa;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+button:hover {
+  background-color: darken(#44bd32, 15%);
+}
+
+@media screen and (max-width: 767px) {
+  .gallery {
+    grid-template-columns: 1fr;
+  }
+}
+/*# sourceMappingURL=maps/main.css.map */
